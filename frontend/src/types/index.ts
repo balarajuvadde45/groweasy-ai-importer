@@ -24,6 +24,9 @@ export interface SkippedRecord {
 
 export interface ImportResult {
   success: boolean;
+  historyId?: string;
+  fileName?: string;
+  createdAt?: string;
   imported: CrmRecord[];
   skipped: SkippedRecord[];
   totalImported: number;
@@ -31,6 +34,21 @@ export interface ImportResult {
   totalProcessed: number;
 }
 
+export interface ImportHistorySummary {
+  id: string;
+  fileName: string;
+  createdAt: string;
+  totalImported: number;
+  totalSkipped: number;
+  totalProcessed: number;
+}
+
+export interface ImportHistoryEntry extends ImportHistorySummary {
+  imported: CrmRecord[];
+  skipped: SkippedRecord[];
+}
+
 export type CsvRow = Record<string, string>;
 
 export type AppStep = "upload" | "preview" | "processing" | "results";
+export type AppView = "import" | "history";

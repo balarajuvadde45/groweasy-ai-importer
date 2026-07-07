@@ -1,6 +1,7 @@
 import "dotenv/config";
 import cors from "cors";
 import express from "express";
+import { historyRouter } from "./routes/history.js";
 import { importRouter } from "./routes/import.js";
 
 const app = express();
@@ -26,6 +27,7 @@ app.get("/api/health", (_req, res) => {
 });
 
 app.use("/api/import", importRouter);
+app.use("/api/history", historyRouter);
 
 app.use(
   (

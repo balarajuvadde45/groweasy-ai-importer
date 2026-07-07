@@ -179,7 +179,10 @@ export function ImporterApp() {
             <div className="mb-6 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
               <div>
                 <h2 className="text-xl font-semibold text-slate-900">Import Complete</h2>
-                <p className="text-sm text-slate-500">AI-extracted CRM records ready for review</p>
+                <p className="text-sm text-slate-500">
+                  {result.fileName ? `${result.fileName} · ` : ""}
+                  Saved to history — view anytime from the History tab
+                </p>
               </div>
               <button
                 type="button"

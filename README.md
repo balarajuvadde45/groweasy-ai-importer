@@ -12,6 +12,7 @@ An intelligent CSV importer that maps arbitrary CSV formats (Facebook leads, Goo
 - **AI-powered field mapping** via OpenAI (with heuristic fallback)
 - **Batch processing** with retry mechanism
 - **Skipped record tracking** (records without email or mobile)
+- **Import history** — review past imports anytime with full record details
 - **Responsive, modern UI** inspired by GrowEasy
 
 ## Tech Stack
@@ -78,12 +79,15 @@ Upload any file from `sample-data/`:
 Health check. Returns `{ status, aiConfigured }`.
 
 ### `POST /api/import`
-Accepts a CSV file (`multipart/form-data`, field: `file`).
+Accepts a CSV file (`multipart/form-data`, field: `file`). Saves the result to import history.
 
 Returns:
 ```json
 {
   "success": true,
+  "historyId": "uuid",
+  "fileName": "leads.csv",
+  "createdAt": "2026-07-07T10:00:00.000Z",
   "imported": [...],
   "skipped": [...],
   "totalImported": 5,
@@ -91,6 +95,15 @@ Returns:
   "totalProcessed": 6
 }
 ```
+
+### `GET /api/history`
+Returns a list of past imports (summary only).
+
+### `GET /api/history/:id`
+Returns full details for a single import, including all imported and skipped records.
+
+### `DELETE /api/history/:id`
+Deletes an import from history.
 
 ## CRM Fields Extracted
 

@@ -2,6 +2,7 @@ import { Router, type Request, type Response } from "express";
 import multer from "multer";
 import { parseCsv } from "../services/csvParser.js";
 import { extractCrmRecords } from "../services/aiExtractor.js";
+import { saveImportHistory } from "../services/historyStore.js";
 
 const upload = multer({
   storage: multer.memoryStorage(),
@@ -32,9 +33,16 @@ importRouter.post("/", upload.single("file"), async (req: Request, res: Response
     }
 
     const result = await extractCrmRecords(rows);
+    const historyEntry = await saveImportHistory({
+      fileName: req.file.originalname,
+      result,
+    });
 
     res.json({
       success: true,
+      historyId: historyEntry.id,
+      fileName: historyEntry.fileName,
+      createdAt: historyEntry.createdAt,
       ...result,
     });
   } catch (error) {

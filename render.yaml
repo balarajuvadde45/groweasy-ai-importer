@@ -8,10 +8,6 @@ services:
     buildCommand: npm install && npm run build
     startCommand: npm start
     healthCheckPath: /api/health
-    disk:
-      name: import-history
-      mountPath: /var/data
-      sizeGB: 1
     envVars:
       - key: NODE_ENV
         value: production
@@ -21,8 +17,6 @@ services:
         value: "15"
       - key: MAX_RETRIES
         value: "3"
-      - key: HISTORY_DATA_DIR
-        value: /var/data
       - key: OPENAI_API_KEY
         sync: false
       - key: CORS_ORIGIN

@@ -1,0 +1,7 @@
+id,created_time,full_name,email,phone_number,company_name,job_title,city,state,country,lead_status,notes
+fb_001,2026-06-29 10:00:00,Rahul Mohammad,rahil@test.com,919579291234,Beauty Corp,Manager,Mumbai,Maharashtra,India,interested,Called twice - follow up needed
+fb_002,2026-06-29 10:05:00,Tarvinder Pal,tarvinderpal@beauty.com,919811362567,Tarvinder Salon,Owner,Delhi,Delhi,India,new,Interested in demo
+fb_003,2026-06-29 10:10:00,Dhruv Bisht,,919711564321,Dhruv Enterprises,CEO,Bangalore,Karnataka,India,contacted,No email provided
+fb_004,2026-06-29 10:15:00,Amit Raheja,,919990110987,Raheja Properties,Director,Pune,Maharashtra,India,not_interested,Not interested
+fb_005,2026-06-29 10:20:00,Amit Shetty,,918040741234,Shetty Realty,Agent,Chennai,Tamil Nadu,India,new,Callback requested
+fb_006,2026-06-29 10:25:00,Amit Singh,,917838091234,Singh Homes,Broker,Hyderabad,Telangana,India,sale_done,Deal closed successfully

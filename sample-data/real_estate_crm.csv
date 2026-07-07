@@ -1,0 +1,6 @@
+Lead ID,Date Added,Client Name,Primary Email,Alt Email,Mobile 1,Mobile 2,Builder,City Name,State Name,Country Name,Agent Email,Lead Stage,Remarks,Project,Possession
+RE001,2026-05-13 14:20:48,John Doe,john.doe@example.com,john.alt@example.com,9876543210,9123456789,GrowEasy,Mumbai,Maharashtra,India,test@gmail.com,Follow Up,Client is asking to reschedule demo,meridian_tower,Q4 2026
+RE002,2026-05-13 14:25:30,Sarah Johnson,sarah.johnson@example.com,,9876543211,,Tech Solutions,Bangalore,Karnataka,India,test@gmail.com,No Answer,Person was busy will try again,leads_on_demand,
+RE003,2026-05-13 14:30:15,Rajesh Patel,rajesh.patel@example.com,,9876543212,,Startup Inc,Delhi,Delhi,India,test@gmail.com,Rejected,Not interested in our services,sarjapur_plots,Immediate
+RE004,2026-05-13 14:35:22,Priya Singh,priya.singh@example.com,,9876543213,,Enterprise Corp,Pune,Maharashtra,India,test@gmail.com,Closed,Deal closed onboarding in progress,eden_park,Ready
+RE005,2026-05-13 14:40:00,Unknown Lead,,,,,No Contact Inc,,,,,New,No contact info at all,,

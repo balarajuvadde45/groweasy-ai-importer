@@ -1,0 +1,14 @@
+---
+pid: 37556
+cwd: "C:\groweasy-ai-importer"
+command: "Set-Location \"C:\\groweasy-ai-importer\\backend\"; npm run dev"
+started_at: 2026-07-07T10:50:05.575Z
+running_for_ms: 110000   
+---
+
+> groweasy-ai-importer-backend@1.0.0 dev
+> tsx watch src/index.ts
+
+GrowEasy AI Importer API running on http://localhost:4000
+4:20:39 pm [tsx] change in ./src\services\aiExtractor.ts Restarting...
+GrowEasy AI Importer API running on http://localhost:4000

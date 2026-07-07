@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.next/
+.env
+.env.local
+*.log
+.DS_Store
+assignment_extracted/
+assignment.zip
+assignment.md
+terminals/
+verify-assignment.ps1

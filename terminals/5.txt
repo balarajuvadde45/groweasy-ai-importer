@@ -1,0 +1,18 @@
+---
+pid: 7612
+cwd: "C:\groweasy-ai-importer"
+command: "Set-Location \"C:\\groweasy-ai-importer\\frontend\"; npm run dev"
+started_at: 2026-07-07T10:50:52.409Z
+running_for_ms: 59999    
+---
+
+> frontend@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.10 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.13:3000
+✓ Ready in 1474ms
+
+○ Compiling / ...
+ GET / 200 in 6.2s (next.js: 5.9s, application-code: 286ms)

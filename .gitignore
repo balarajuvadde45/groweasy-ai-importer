@@ -6,10 +6,5 @@ backend/data/
 .env.local
 *.log
 .DS_Store
-assignment_extracted/
-assignment.zip
-assignment.md
-Software Developer (Intern _ Full-Time) Assignment.docx
-terminals/
 verify-assignment.ps1
 .vercel

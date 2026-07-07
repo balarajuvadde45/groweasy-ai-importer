@@ -29,7 +29,8 @@ historyRouter.get("/", async (_req: Request, res: Response) => {
 
 historyRouter.get("/:id", async (req: Request, res: Response) => {
   try {
-    const entry = await getImportHistory(req.params.id);
+    const id = String(req.params.id);
+    const entry = await getImportHistory(id);
 
     if (!entry) {
       res.status(404).json({ error: "Import history not found" });
@@ -45,7 +46,8 @@ historyRouter.get("/:id", async (req: Request, res: Response) => {
 
 historyRouter.delete("/:id", async (req: Request, res: Response) => {
   try {
-    const deleted = await deleteImportHistory(req.params.id);
+    const id = String(req.params.id);
+    const deleted = await deleteImportHistory(id);
 
     if (!deleted) {
       res.status(404).json({ error: "Import history not found" });

@@ -2,8 +2,6 @@
 
 An intelligent CSV importer that maps arbitrary CSV formats (Facebook leads, Google Ads, Excel exports, real estate CRMs, etc.) into standardized GrowEasy CRM fields using AI.
 
-**Position:** Software Developer (Full-Time)
-
 ## Features
 
 - **4-step import flow:** Upload → Preview → Confirm → Results
@@ -158,17 +156,16 @@ npm test
 
 ## Deployment
 
-### Backend (Railway / Render)
-1. Deploy `backend/` directory
-2. Set environment variables
-3. Start command: `npm start`
+See **[SUBMISSION.md](./SUBMISSION.md)** for the complete step-by-step guide (GitHub + Render + Vercel).
 
-### Frontend (Vercel)
-1. Deploy `frontend/` directory
-2. Set `NEXT_PUBLIC_API_URL` to your backend URL
+### Quick overview
 
-## Submission
+| Service | Platform | Root Directory |
+|---------|----------|----------------|
+| Backend API | [Render](https://render.com) (free) | `backend/` |
+| Frontend | [Vercel](https://vercel.com) (free) | `frontend/` |
 
-- **Email:** varun@groweasy.ai
-- **Include:** Hosted URL, GitHub repo, position (Full-Time)
-- **Deadline:** 12 July 2026
+**Backend env vars (Render):** `OPENAI_API_KEY`, `CORS_ORIGIN` (your Vercel URL)  
+**Frontend env vars (Vercel):** `NEXT_PUBLIC_API_URL` (your Render URL)
+
+A `render.yaml` blueprint is included for one-click backend deploy.
